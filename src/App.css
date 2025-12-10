@@ -6,7 +6,7 @@
   box-sizing: border-box;
   list-style: none;
   text-decoration: none;
-  font-family: "Inter";
+  font-family: "Inter 18pt";
 }
 
 body {
@@ -150,7 +150,7 @@ a {
   width: fit-content;
 }
 
-.search-bar {
+.search-bar form {
   display: flex;
   justify-content: space-between;
   align-items: center;

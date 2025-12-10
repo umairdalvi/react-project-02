@@ -1,13 +1,23 @@
-import Button from "./Button"
+import Button from "./Button";
 
 const SearchBar = ({ clickHandler }) => {
+  return (
+    <div className="search-bar">
+      <form
+        onSubmit={(e) => {
+          e.preventDefault();
+          clickHandler();
+        }}
+      >
+        <input
+          type="text"
+          placeholder="Enter username to search"
+          id="search-input"
+        />
+        <Button clickHandler={clickHandler} text="Search" />
+      </form>
+    </div>
+  );
+};
 
-    return (
-        <div className="search-bar">
-            <input type="text" placeholder="Enter username to search" name="search-input" id="search-input" />
-            <Button clickHandler={clickHandler} text='Search' />
-        </div>
-    )
-}
-
-export default SearchBar
+export default SearchBar;
